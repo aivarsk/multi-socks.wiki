@@ -15,7 +15,7 @@ tar xzf Python-2.7.6.tgz
 cd Python-2.7.6
 ./configure --prefix=/usr/local
 sudo make
-sudo make alt install
+sudo make altinstall
 `````
 This will install a secondary Python at /usr/local. Your system Python will sill be the older version. You can invoke the old version using `python` or the newer one using `python2.7` directly into your console.
 
