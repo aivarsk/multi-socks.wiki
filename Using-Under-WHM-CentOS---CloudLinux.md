@@ -1,10 +1,8 @@
 This guide will help you setup and use this tool under WHM CentOS / CloudLinux servers.
 
-If you're here, by now you know running multi-socks out-of-the-box under a WHM server won't work. You'll get a bunch of errors and won't be usable.
+If you're here, by now you know running multi-socks out-of-the-box under a WHM server is not possible. This issue is caused by the old version of Python bundled with CentOS / CloudLinux. 
 
-This issue was caused by the old version of Python included on CentOS / CloudLinux. The best way to solve this is to install a different version of Python side-by-side with the system older version (so you won't break yum or anything) and then run multi-scoks on a virtual env.
-
-You can follow this introductions in order to get it working...
+To run multi-socks you need to install a different version of Python side-by-side with the system (older) version (so you won't break yum or anything else) and then run multi-scoks on a virtual env.
 
 # Install a compatible Python
 `````
@@ -27,7 +25,7 @@ user@server [~]# python2.7 -V
 Python 2.7.6
 user@server [~]# 
 `````
-As you can see, the two versions are installed and working without conflicting with each other!
+As you can see, the two versions are installed and working without conflicting!
 
 # Install PIP
 `````
